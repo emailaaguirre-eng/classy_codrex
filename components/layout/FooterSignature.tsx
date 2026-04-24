@@ -77,7 +77,7 @@ export function FooterSignature({ data }: { data: FooterSignatureData }) {
           </div>
         </div>
         <p className="mt-16 font-mono text-[10px] uppercase tracking-[0.35em] text-[var(--muted)]/80">
-          © {new Date().getFullYear()} {brand}. Crafted as a mark, not a template.
+          © {new Date().getFullYear()} B&D Servicing LLC. CoDre-X is a mark of B&D Servicing.
         </p>
       </div>
     </footer>

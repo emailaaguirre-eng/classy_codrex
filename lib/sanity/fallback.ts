@@ -6,9 +6,9 @@ export const FALLBACK_SLUG = "home";
 export const fallbackSiteSettings: SiteSettingsData = {
   siteTitle: "CoDre-X",
   defaultSeo: {
-    metaTitle: "CoDre-X — Digital maker’s mark",
+    metaTitle: "CoDre-X — Premium development mark by B&D Servicing",
     metaDescription:
-      "A signature of exceptional digital work. Precision, atmosphere, and structure—where interfaces, systems, and operations meet craft.",
+      "CoDre-X is the premium development mark of B&D Servicing, delivering high-trust websites, web applications, automation, and operational systems.",
     keywords: [
       "digital craft",
       "web systems",
@@ -18,9 +18,9 @@ export const fallbackSiteSettings: SiteSettingsData = {
     ],
   },
   footer: {
-    inscription: "Built to be remembered. Structured to endure.",
-    sealPhrase: "The mark appears where craft meets consequence.",
-    poweredPrefix: "Powered by",
+    inscription: "Premium digital systems, authored with precision.",
+    sealPhrase: "CoDre-X is the premium development mark of B&D Servicing.",
+    poweredPrefix: "A mark of",
     brandName: "CoDre-X",
     glyphLabel: "CoDre-X monogram",
   },
@@ -35,12 +35,12 @@ export const fallbackHomepage: HomepageData = {
       _key: "hero1",
       _type: "heroSection",
       hero: {
-        eyebrow: "Digital maker’s mark",
-        headline: "Where systems become signature.",
-        subheadline: "Crafted in code. Marked by intent.",
+        eyebrow: "Premium development services",
+        headline: "CoDre-X is where premium digital development meets business clarity.",
+        subheadline: "The signature standard of B&D Servicing.",
         supportingText:
-          "CoDre-X is the quiet seal on work that demands both beauty and backbone—surfaces you want to linger on, systems you never have to fight, and the invisible architecture that holds it all together.",
-        ctaLabel: "Read the mark",
+          "CoDre-X is B&D Servicing’s premium development standard for high-trust websites, web applications, automation, and operational systems built to perform and endure.",
+        ctaLabel: "Book a discovery call",
         ctaHref: "#meaning",
         motifCaption: "Precision · Atmosphere · Structure",
       },
@@ -48,74 +48,73 @@ export const fallbackHomepage: HomepageData = {
     {
       _key: "mean1",
       _type: "meaningSection",
-      eyebrow: "What CoDre-X means",
-      title: "Not a byline. A standard.",
-      body: "When “Powered by CoDre-X” appears, it signals more than production—it signals authorship. Custom thinking, disciplined execution, and a refusal to ship anything that feels borrowed or rushed.\n\nIt is the mark of someone who treats digital work as both instrument and inscription: measurable, felt, and built to last beyond the launch date.",
+      eyebrow: "What the mark means",
+      title: "A premium standard inside B&D Servicing.",
+      body: "CoDre-X is not a separate agency; it is B&D Servicing’s quality standard across every delivery.\n\nClients can expect thoughtful design, disciplined engineering, and dependable execution from discovery through launch and support.",
       quote: {
-        quote:
-          "The best digital work is both invisible and unforgettable—the frame you never notice and the detail you never forget.",
+        quote: "Premium work should feel clear on day one and stay reliable long after launch.",
       },
     },
     {
       _key: "cap1",
       _type: "capabilitiesSection",
-      eyebrow: "Constellation",
-      title: "Disciplines, not deliverables.",
+      eyebrow: "Capabilities",
+      title: "Full-stack services built for outcomes.",
       introduction:
-        "Work clusters where strategy, interface, and infrastructure overlap—without collapsing into a generic services grid.",
+        "From customer-facing surfaces to internal systems, each engagement is shaped around measurable outcomes: faster delivery, stronger conversion, operational efficiency, maintainability, and reliability.",
       groups: [
         {
-          title: "Digital Surfaces",
-          summary: "Premium sites, branded experiences, and interfaces with atmosphere.",
+          title: "Websites & Digital Experiences",
+          summary: "Premium web presence designed to strengthen trust and increase qualified conversion.",
           signals: [
-            "Editorial rhythm & typographic discipline",
-            "Responsive systems with intentional motion",
-            "Brand-native components, not theme residue",
+            "Clear messaging architecture that guides decisions",
+            "Responsive UI systems with intentional motion and speed",
+            "Conversion-focused page structure without visual compromise",
           ],
         },
         {
-          title: "Intelligent Systems",
-          summary: "AI-assisted utilities, decision support, and human-centered automation.",
+          title: "Web Applications",
+          summary: "Custom applications that reduce process friction and improve team velocity.",
           signals: [
-            "Assisted workflows that preserve judgment",
-            "Structured prompts and guard-railed tools",
-            "Interfaces that teach as they perform",
+            "Role-aware workflows and secure access models",
+            "Frontend and backend architecture aligned to growth",
+            "Maintainable codebases with clear boundaries and handoff readiness",
           ],
         },
         {
-          title: "Workflow Architecture",
-          summary: "Portals, handoffs, and operational clarity across teams.",
+          title: "Operational Systems & Portals",
+          summary: "Internal tools and client portals that make status, ownership, and next actions obvious.",
           signals: [
-            "Role-aware journeys",
-            "Status, ownership, and auditability",
-            "Reduced friction without reduced rigor",
+            "Structured handoffs and audit-friendly process visibility",
+            "Dashboards that improve daily clarity and accountability",
+            "Reduced manual overhead without sacrificing control",
           ],
         },
         {
-          title: "Automation & Precision",
-          summary: "Repeatable processes encoded with care for edge cases.",
+          title: "Automation & Integrations",
+          summary: "Reliable automations and integrations that remove repetitive work and reduce errors.",
           signals: [
-            "Notifications that respect attention",
-            "Integration seams you can trust",
-            "Documentation as part of the build",
+            "Event-driven flows, notifications, and validation logic",
+            "API and data integrations built for stability",
+            "Operational documentation included as part of delivery",
           ],
         },
         {
-          title: "Interfaces with Atmosphere",
-          summary: "Dashboards and internal tools that feel considered, not utilitarian by accident.",
+          title: "Local & Specialized Software",
+          summary: "Purpose-built software for teams that need tighter workflows beyond browser-first defaults.",
           signals: [
-            "Density without noise",
-            "Hierarchy you can scan in seconds",
-            "Dark-mode calm where it matters",
+            "Task-focused interfaces designed for operational speed",
+            "Systems tailored to real environments and edge cases",
+            "Long-term maintainability with practical deployment strategy",
           ],
         },
         {
-          title: "Operational Design",
-          summary: "Infrastructure, cleanup, and modernization with taste.",
+          title: "Modernization & Reliability",
+          summary: "Legacy cleanup and platform hardening that improve uptime, confidence, and change velocity.",
           signals: [
-            "Technical debt addressed, not disguised",
-            "Migration paths that protect uptime",
-            "Environments that invite maintenance",
+            "Technical debt reduction with staged migration plans",
+            "Performance and reliability tuning across the stack",
+            "Environments that are easier to maintain and extend",
           ],
         },
       ],
@@ -123,46 +122,46 @@ export const fallbackHomepage: HomepageData = {
     {
       _key: "sig1",
       _type: "signalsSection",
-      eyebrow: "Selected signals",
-      title: "Authorship without the case-study theater.",
+      eyebrow: "Representative work",
+      title: "Selected engagements.",
       introduction:
-        "No fabricated logos. No hollow metrics. Only signals—kinds of work where CoDre-X is the caliber of thinking behind the screen.",
+        "Examples of where the CoDre-X standard is applied through B&D Servicing engagements, with a focus on measurable business value.",
       signals: [
         {
           title: "High-trust service presence",
           category: "Surface",
           descriptor:
-            "A flagship site for a premium service business—clarity first, warmth second, conversion woven into the narrative rather than bolted on.",
+            "A premium service website structured to build trust quickly and improve qualified lead conversion.",
         },
         {
           title: "Operations dashboard",
           category: "System",
           descriptor:
-            "A branded internal console where state, responsibility, and next actions are obvious at a glance.",
+            "An internal dashboard that makes ownership, status, and priorities clear in seconds.",
         },
         {
           title: "Interactive portal",
           category: "Portal",
           descriptor:
-            "A client-facing gateway with progressive disclosure—simple until it needs to be deep.",
+            "A client portal with guided complexity, improving service transparency and reducing support load.",
         },
         {
           title: "Automation-heavy workflow",
           category: "Automation",
           descriptor:
-            "Handoffs, reminders, and validations encoded so teams stop improvising the process.",
+            "Workflow automation that standardizes handoffs, cuts manual repetition, and improves consistency.",
         },
         {
           title: "Conversion landing",
           category: "Surface",
           descriptor:
-            "A single-scenario page with editorial tension: one story, one action, no clutter.",
+            "A focused landing experience engineered around one story, one action, and one measurable conversion goal.",
         },
         {
           title: "AI-assisted utility",
           category: "Intelligence",
           descriptor:
-            "A focused tool that accelerates judgment instead of replacing it—guardrails included.",
+            "An AI-assisted internal utility that speeds decisions with practical guardrails and human oversight.",
         },
       ],
     },
@@ -170,34 +169,34 @@ export const fallbackHomepage: HomepageData = {
       _key: "phi1",
       _type: "buildPhilosophySection",
       content: {
-        eyebrow: "Build philosophy",
-        title: "Structure is a form of care.",
+        eyebrow: "How we build",
+        title: "Premium delivery is process plus craft.",
         introduction:
-          "CoDre-X treats every layer of the stack as part of the experience—from the first pixel to the last log line.",
+          "Every engagement follows a clear full-stack approach: strategy, architecture, implementation, launch, and continuous improvement.",
         pillars: [
           {
-            title: "Structure matters",
-            body: "Order in the codebase becomes calm in the product. Naming, boundaries, and contracts are part of the interface.",
+            title: "Clarity before complexity",
+            body: "Scope, constraints, and success criteria are defined early so teams move faster with fewer surprises.",
           },
           {
-            title: "Details matter",
-            body: "Micro-interactions, loading states, and error copy are not polish—they are the product admitting it respects the user.",
+            title: "Design that performs",
+            body: "Visual quality and UX precision are tied to outcomes such as trust, usability, and conversion.",
           },
           {
-            title: "Invisible systems matter",
-            body: "Caching, queues, and permissions should feel inevitable. Nobody should see the scaffolding shake.",
+            title: "Engineering for reliability",
+            body: "Architecture, permissions, integrations, and data flows are built for stability under real operating conditions.",
           },
           {
-            title: "Tools should feel good",
-            body: "Internal software deserves the same empathy as customer-facing work—especially because it is used daily.",
+            title: "Operational efficiency",
+            body: "Automation and tooling reduce repetitive effort, increase consistency, and protect team focus.",
           },
           {
-            title: "Beauty and utility are allies",
-            body: "Atmosphere without function is decoration. Function without atmosphere is fatigue. CoDre-X pursues both.",
+            title: "Maintainable by design",
+            body: "Documentation, code structure, and deployment decisions are planned for long-term maintainability.",
           },
         ],
         quote: {
-          quote: "Luxury is not excess. It is the absence of friction you did not earn.",
+          quote: "The premium standard is simple: clear outcomes, refined execution, and dependable systems.",
           attribution: "",
         },
       },
@@ -205,13 +204,13 @@ export const fallbackHomepage: HomepageData = {
     {
       _key: "exp1",
       _type: "experimentsSection",
-      eyebrow: "Forward signal",
-      title: "Experiments in motion.",
-      lead: "CoDre-X continues in prototypes, private interfaces, and systems that never see a marketing page—work that sharpens the next public build.",
+      eyebrow: "Next step",
+      title: "Start the right build.",
+      lead: "Whether you need a premium website, a custom application, or operational automation, B&D Servicing can scope the right path under the CoDre-X standard.",
       items: [
-        { title: "Living design tokens", note: "Cross-surface theming with runtime discipline." },
-        { title: "Narrative CMS patterns", note: "Editorial layouts driven by structured content, not rigid templates." },
-        { title: "Operational copilots", note: "Human-in-the-loop assistants scoped to real tasks." },
+        { title: "Book a discovery call", note: "Align goals, constraints, and timeline with a senior full-stack perspective." },
+        { title: "Request a scope brief", note: "Receive a structured recommendation for architecture, phases, and investment." },
+        { title: "Discuss your build", note: "Review your current stack and identify the fastest path to durable improvement." },
       ],
     },
   ],
